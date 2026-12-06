@@ -1,7 +1,7 @@
 {
- "state": "fresh",
- "updated": "2026-12-06T07:24:53Z",
- "last_alert_ts": 1796540959,
- "stale_since": "2026-12-06T07:09:19Z",
+ "state": "stale",
+ "updated": "2026-12-06T13:52:13Z",
+ "last_alert_ts": 1796565133,
+ "stale_since": "2026-12-06T13:52:13Z",
  "tick_seen": true
 }
