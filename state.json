@@ -1,6 +1,6 @@
 {
- "state": "stale",
- "updated": "2026-12-06T13:52:13Z",
+ "state": "fresh",
+ "updated": "2026-12-06T14:02:07Z",
  "last_alert_ts": 1796565133,
  "stale_since": "2026-12-06T13:52:13Z",
  "tick_seen": true
